@@ -621,9 +621,10 @@ nav a:hover {
 
 .newsletter-video {
     display: block;
-    width: 100%;
+    width: min(100%, 420px);
+    aspect-ratio: 16 / 9;
     height: auto;
-    margin-bottom: 26px;
+    margin: 0 auto 26px;
     border: 1px solid #444444;
     background: #111111;
 }
@@ -681,8 +682,9 @@ nav a:hover {
 
 .newsletter-artwork img {
     display: block;
-    width: 100%;
+    width: min(100%, 420px);
     height: auto;
+    margin-inline: auto;
 }
 
 .newsletter-artwork figcaption {
