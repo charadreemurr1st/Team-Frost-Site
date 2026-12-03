@@ -605,6 +605,29 @@ nav a:hover {
     color: #FFF200;
 }
 
+.newsletter-question {
+    margin: 38px 0 18px;
+    color: #FFFFFF;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.newsletter-caption {
+    margin-top: -14px !important;
+    color: #AAAAAA !important;
+    font-size: 0.9rem !important;
+    font-style: italic;
+}
+
+.newsletter-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 26px;
+    border: 1px solid #444444;
+    background: #111111;
+}
+
 .newsletter-big-text {
     margin: 36px 0 0 !important;
     color: #FFF200 !important;
@@ -649,6 +672,64 @@ nav a:hover {
 
 .newsletter-footer p {
     margin: 0 0 18px;
+}
+
+.newsletter-artwork {
+    margin: 72px 0 0;
+    text-align: center;
+}
+
+.newsletter-artwork img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.newsletter-artwork figcaption {
+    margin-top: 14px;
+    color: #FFF200;
+    font-family: 'Determination Mono', monospace;
+    font-size: 0.8rem;
+}
+
+.newsletter-archive-list {
+    margin: 0 20px;
+}
+
+.newsletter-archive-item {
+    padding: 30px 0;
+    border-top: 1px solid #444444;
+}
+
+.newsletter-archive-date {
+    margin-bottom: 14px;
+    color: #AAAAAA;
+    font-family: 'Determination Mono', monospace;
+    font-size: 0.8rem;
+}
+
+.newsletter-archive-item h2 {
+    margin-bottom: 16px;
+    font-family: 'Determination Mono', monospace;
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+.newsletter-archive-link {
+    color: #FFF200;
+    border: 0;
+}
+
+.newsletter-archive-link:hover {
+    background: transparent;
+    color: #FFFFFF;
+}
+
+.newsletter-archive-item > p:not(.newsletter-archive-date) {
+    margin-bottom: 22px;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    line-height: 1.6;
 }
 
 footer {
